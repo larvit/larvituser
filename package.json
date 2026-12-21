@@ -1,6 +1,6 @@
 {
   "name": "larvituser",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "author": {
     "name": "Mikael 'Lilleman' Göransson",
     "email": "lilleman@larvit.se",
@@ -10,7 +10,7 @@
   "dependencies": {
     "bcryptjs": "3.0.3",
     "larvitdbmigration": "7.0.229",
-    "larvitutils": "5.1.220",
+    "larvitutils": "5.1.221",
     "luxon": "3.7.2",
     "uuid": "11.1.0"
   },
@@ -26,8 +26,8 @@
     "@typescript-eslint/parser": "7.18.0",
     "eslint": "8.57.1",
     "freeport": "1.0.5",
-    "larvitdb": "3.2.164",
-    "mocha": "11.8.0",
+    "larvitdb": "3.2.166",
+    "mocha": "11.8.2",
     "mocha-eslint": "7.0.0",
     "nyc": "18.0.0",
     "ts-node": "10.9.2",
